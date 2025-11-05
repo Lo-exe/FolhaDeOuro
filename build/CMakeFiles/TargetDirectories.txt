@@ -1,0 +1,8 @@
+/home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/build/CMakeFiles/programa.dir
+/home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/build/CMakeFiles/Tutorials2024.dir
+/home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/build/CMakeFiles/edit_cache.dir
+/home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/build/CMakeFiles/rebuild_cache.dir
+/home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/build/CMakeFiles/list_install_components.dir
+/home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/build/CMakeFiles/install.dir
+/home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/build/CMakeFiles/install/local.dir
+/home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/build/CMakeFiles/install/strip.dir
