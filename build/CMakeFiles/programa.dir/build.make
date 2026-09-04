@@ -125,12 +125,57 @@ CMakeFiles/programa.dir/source/MyPrimaryGenerator/MyPrimaryGenerator.cpp.s: cmak
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/programa.dir/source/MyPrimaryGenerator/MyPrimaryGenerator.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/source/MyPrimaryGenerator/MyPrimaryGenerator.cpp -o CMakeFiles/programa.dir/source/MyPrimaryGenerator/MyPrimaryGenerator.cpp.s
 
+CMakeFiles/programa.dir/source/TrajectoryRecorder/TrajectoryRecorder.cpp.o: CMakeFiles/programa.dir/flags.make
+CMakeFiles/programa.dir/source/TrajectoryRecorder/TrajectoryRecorder.cpp.o: /home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/source/TrajectoryRecorder/TrajectoryRecorder.cpp
+CMakeFiles/programa.dir/source/TrajectoryRecorder/TrajectoryRecorder.cpp.o: CMakeFiles/programa.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/programa.dir/source/TrajectoryRecorder/TrajectoryRecorder.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/programa.dir/source/TrajectoryRecorder/TrajectoryRecorder.cpp.o -MF CMakeFiles/programa.dir/source/TrajectoryRecorder/TrajectoryRecorder.cpp.o.d -o CMakeFiles/programa.dir/source/TrajectoryRecorder/TrajectoryRecorder.cpp.o -c /home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/source/TrajectoryRecorder/TrajectoryRecorder.cpp
+
+CMakeFiles/programa.dir/source/TrajectoryRecorder/TrajectoryRecorder.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/programa.dir/source/TrajectoryRecorder/TrajectoryRecorder.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/source/TrajectoryRecorder/TrajectoryRecorder.cpp > CMakeFiles/programa.dir/source/TrajectoryRecorder/TrajectoryRecorder.cpp.i
+
+CMakeFiles/programa.dir/source/TrajectoryRecorder/TrajectoryRecorder.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/programa.dir/source/TrajectoryRecorder/TrajectoryRecorder.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/source/TrajectoryRecorder/TrajectoryRecorder.cpp -o CMakeFiles/programa.dir/source/TrajectoryRecorder/TrajectoryRecorder.cpp.s
+
+CMakeFiles/programa.dir/source/MySteppingAction/MySteppingAction.cpp.o: CMakeFiles/programa.dir/flags.make
+CMakeFiles/programa.dir/source/MySteppingAction/MySteppingAction.cpp.o: /home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/source/MySteppingAction/MySteppingAction.cpp
+CMakeFiles/programa.dir/source/MySteppingAction/MySteppingAction.cpp.o: CMakeFiles/programa.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/programa.dir/source/MySteppingAction/MySteppingAction.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/programa.dir/source/MySteppingAction/MySteppingAction.cpp.o -MF CMakeFiles/programa.dir/source/MySteppingAction/MySteppingAction.cpp.o.d -o CMakeFiles/programa.dir/source/MySteppingAction/MySteppingAction.cpp.o -c /home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/source/MySteppingAction/MySteppingAction.cpp
+
+CMakeFiles/programa.dir/source/MySteppingAction/MySteppingAction.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/programa.dir/source/MySteppingAction/MySteppingAction.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/source/MySteppingAction/MySteppingAction.cpp > CMakeFiles/programa.dir/source/MySteppingAction/MySteppingAction.cpp.i
+
+CMakeFiles/programa.dir/source/MySteppingAction/MySteppingAction.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/programa.dir/source/MySteppingAction/MySteppingAction.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/source/MySteppingAction/MySteppingAction.cpp -o CMakeFiles/programa.dir/source/MySteppingAction/MySteppingAction.cpp.s
+
+CMakeFiles/programa.dir/source/MyRunAction/MyRunAction.cpp.o: CMakeFiles/programa.dir/flags.make
+CMakeFiles/programa.dir/source/MyRunAction/MyRunAction.cpp.o: /home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/source/MyRunAction/MyRunAction.cpp
+CMakeFiles/programa.dir/source/MyRunAction/MyRunAction.cpp.o: CMakeFiles/programa.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/programa.dir/source/MyRunAction/MyRunAction.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/programa.dir/source/MyRunAction/MyRunAction.cpp.o -MF CMakeFiles/programa.dir/source/MyRunAction/MyRunAction.cpp.o.d -o CMakeFiles/programa.dir/source/MyRunAction/MyRunAction.cpp.o -c /home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/source/MyRunAction/MyRunAction.cpp
+
+CMakeFiles/programa.dir/source/MyRunAction/MyRunAction.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/programa.dir/source/MyRunAction/MyRunAction.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/source/MyRunAction/MyRunAction.cpp > CMakeFiles/programa.dir/source/MyRunAction/MyRunAction.cpp.i
+
+CMakeFiles/programa.dir/source/MyRunAction/MyRunAction.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/programa.dir/source/MyRunAction/MyRunAction.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/source/MyRunAction/MyRunAction.cpp -o CMakeFiles/programa.dir/source/MyRunAction/MyRunAction.cpp.s
+
 # Object files for target programa
 programa_OBJECTS = \
 "CMakeFiles/programa.dir/main.cpp.o" \
 "CMakeFiles/programa.dir/source/Detector/Detector.cpp.o" \
 "CMakeFiles/programa.dir/source/MyActionInitialization/MyActionInitialization.cpp.o" \
-"CMakeFiles/programa.dir/source/MyPrimaryGenerator/MyPrimaryGenerator.cpp.o"
+"CMakeFiles/programa.dir/source/MyPrimaryGenerator/MyPrimaryGenerator.cpp.o" \
+"CMakeFiles/programa.dir/source/TrajectoryRecorder/TrajectoryRecorder.cpp.o" \
+"CMakeFiles/programa.dir/source/MySteppingAction/MySteppingAction.cpp.o" \
+"CMakeFiles/programa.dir/source/MyRunAction/MyRunAction.cpp.o"
 
 # External object files for target programa
 programa_EXTERNAL_OBJECTS =
@@ -139,6 +184,9 @@ programa: CMakeFiles/programa.dir/main.cpp.o
 programa: CMakeFiles/programa.dir/source/Detector/Detector.cpp.o
 programa: CMakeFiles/programa.dir/source/MyActionInitialization/MyActionInitialization.cpp.o
 programa: CMakeFiles/programa.dir/source/MyPrimaryGenerator/MyPrimaryGenerator.cpp.o
+programa: CMakeFiles/programa.dir/source/TrajectoryRecorder/TrajectoryRecorder.cpp.o
+programa: CMakeFiles/programa.dir/source/MySteppingAction/MySteppingAction.cpp.o
+programa: CMakeFiles/programa.dir/source/MyRunAction/MyRunAction.cpp.o
 programa: CMakeFiles/programa.dir/build.make
 programa: /home/lorenzo/Scientific/geant4/install/lib/libG4Tree.so
 programa: /home/lorenzo/Scientific/geant4/install/lib/libG4FR.so
@@ -181,7 +229,7 @@ programa: /home/lorenzo/Scientific/geant4/install/lib/libG4global.so
 programa: /home/lorenzo/Scientific/geant4/install/lib/libG4clhep.so
 programa: /home/lorenzo/Scientific/geant4/install/lib/libG4ptl.so.3.0.0
 programa: CMakeFiles/programa.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable programa"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Linking CXX executable programa"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/programa.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

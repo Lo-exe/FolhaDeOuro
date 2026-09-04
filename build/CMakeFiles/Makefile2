@@ -82,12 +82,12 @@ clean: CMakeFiles/Tutorials2024.dir/clean
 CMakeFiles/programa.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/programa.dir/build.make CMakeFiles/programa.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/programa.dir/build.make CMakeFiles/programa.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/build/CMakeFiles --progress-num=1,2,3,4,5 "Built target programa"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/build/CMakeFiles --progress-num=1,2,3,4,5,6,7,8 "Built target programa"
 .PHONY : CMakeFiles/programa.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/programa.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/build/CMakeFiles 5
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/build/CMakeFiles 8
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/programa.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/build/CMakeFiles 0
 .PHONY : CMakeFiles/programa.dir/rule
@@ -113,7 +113,7 @@ CMakeFiles/Tutorials2024.dir/all: CMakeFiles/programa.dir/all
 
 # Build rule for subdir invocation for target.
 CMakeFiles/Tutorials2024.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/build/CMakeFiles 5
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/build/CMakeFiles 8
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/Tutorials2024.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/build/CMakeFiles 0
 .PHONY : CMakeFiles/Tutorials2024.dir/rule

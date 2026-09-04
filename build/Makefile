@@ -283,6 +283,78 @@ source/MyPrimaryGenerator/MyPrimaryGenerator.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/programa.dir/build.make CMakeFiles/programa.dir/source/MyPrimaryGenerator/MyPrimaryGenerator.cpp.s
 .PHONY : source/MyPrimaryGenerator/MyPrimaryGenerator.cpp.s
 
+source/MyRunAction/MyRunAction.o: source/MyRunAction/MyRunAction.cpp.o
+.PHONY : source/MyRunAction/MyRunAction.o
+
+# target to build an object file
+source/MyRunAction/MyRunAction.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/programa.dir/build.make CMakeFiles/programa.dir/source/MyRunAction/MyRunAction.cpp.o
+.PHONY : source/MyRunAction/MyRunAction.cpp.o
+
+source/MyRunAction/MyRunAction.i: source/MyRunAction/MyRunAction.cpp.i
+.PHONY : source/MyRunAction/MyRunAction.i
+
+# target to preprocess a source file
+source/MyRunAction/MyRunAction.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/programa.dir/build.make CMakeFiles/programa.dir/source/MyRunAction/MyRunAction.cpp.i
+.PHONY : source/MyRunAction/MyRunAction.cpp.i
+
+source/MyRunAction/MyRunAction.s: source/MyRunAction/MyRunAction.cpp.s
+.PHONY : source/MyRunAction/MyRunAction.s
+
+# target to generate assembly for a file
+source/MyRunAction/MyRunAction.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/programa.dir/build.make CMakeFiles/programa.dir/source/MyRunAction/MyRunAction.cpp.s
+.PHONY : source/MyRunAction/MyRunAction.cpp.s
+
+source/MySteppingAction/MySteppingAction.o: source/MySteppingAction/MySteppingAction.cpp.o
+.PHONY : source/MySteppingAction/MySteppingAction.o
+
+# target to build an object file
+source/MySteppingAction/MySteppingAction.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/programa.dir/build.make CMakeFiles/programa.dir/source/MySteppingAction/MySteppingAction.cpp.o
+.PHONY : source/MySteppingAction/MySteppingAction.cpp.o
+
+source/MySteppingAction/MySteppingAction.i: source/MySteppingAction/MySteppingAction.cpp.i
+.PHONY : source/MySteppingAction/MySteppingAction.i
+
+# target to preprocess a source file
+source/MySteppingAction/MySteppingAction.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/programa.dir/build.make CMakeFiles/programa.dir/source/MySteppingAction/MySteppingAction.cpp.i
+.PHONY : source/MySteppingAction/MySteppingAction.cpp.i
+
+source/MySteppingAction/MySteppingAction.s: source/MySteppingAction/MySteppingAction.cpp.s
+.PHONY : source/MySteppingAction/MySteppingAction.s
+
+# target to generate assembly for a file
+source/MySteppingAction/MySteppingAction.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/programa.dir/build.make CMakeFiles/programa.dir/source/MySteppingAction/MySteppingAction.cpp.s
+.PHONY : source/MySteppingAction/MySteppingAction.cpp.s
+
+source/TrajectoryRecorder/TrajectoryRecorder.o: source/TrajectoryRecorder/TrajectoryRecorder.cpp.o
+.PHONY : source/TrajectoryRecorder/TrajectoryRecorder.o
+
+# target to build an object file
+source/TrajectoryRecorder/TrajectoryRecorder.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/programa.dir/build.make CMakeFiles/programa.dir/source/TrajectoryRecorder/TrajectoryRecorder.cpp.o
+.PHONY : source/TrajectoryRecorder/TrajectoryRecorder.cpp.o
+
+source/TrajectoryRecorder/TrajectoryRecorder.i: source/TrajectoryRecorder/TrajectoryRecorder.cpp.i
+.PHONY : source/TrajectoryRecorder/TrajectoryRecorder.i
+
+# target to preprocess a source file
+source/TrajectoryRecorder/TrajectoryRecorder.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/programa.dir/build.make CMakeFiles/programa.dir/source/TrajectoryRecorder/TrajectoryRecorder.cpp.i
+.PHONY : source/TrajectoryRecorder/TrajectoryRecorder.cpp.i
+
+source/TrajectoryRecorder/TrajectoryRecorder.s: source/TrajectoryRecorder/TrajectoryRecorder.cpp.s
+.PHONY : source/TrajectoryRecorder/TrajectoryRecorder.s
+
+# target to generate assembly for a file
+source/TrajectoryRecorder/TrajectoryRecorder.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/programa.dir/build.make CMakeFiles/programa.dir/source/TrajectoryRecorder/TrajectoryRecorder.cpp.s
+.PHONY : source/TrajectoryRecorder/TrajectoryRecorder.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -309,6 +381,15 @@ help:
 	@echo "... source/MyPrimaryGenerator/MyPrimaryGenerator.o"
 	@echo "... source/MyPrimaryGenerator/MyPrimaryGenerator.i"
 	@echo "... source/MyPrimaryGenerator/MyPrimaryGenerator.s"
+	@echo "... source/MyRunAction/MyRunAction.o"
+	@echo "... source/MyRunAction/MyRunAction.i"
+	@echo "... source/MyRunAction/MyRunAction.s"
+	@echo "... source/MySteppingAction/MySteppingAction.o"
+	@echo "... source/MySteppingAction/MySteppingAction.i"
+	@echo "... source/MySteppingAction/MySteppingAction.s"
+	@echo "... source/TrajectoryRecorder/TrajectoryRecorder.o"
+	@echo "... source/TrajectoryRecorder/TrajectoryRecorder.i"
+	@echo "... source/TrajectoryRecorder/TrajectoryRecorder.s"
 .PHONY : help
 
 

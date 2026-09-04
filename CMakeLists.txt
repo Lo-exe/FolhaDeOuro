@@ -28,7 +28,7 @@ include(${Geant4_USE_FILE})
 #
 include_directories(
 	${Geant4_INCLUDE_DIR}	
-	#${CMAKE_CURRENT_SOURCE_DIR}/include
+	${CMAKE_CURRENT_SOURCE_DIR}
 					)
 
 
@@ -38,11 +38,14 @@ include_directories(
 #----------------------------------------------------------------------------
 # Add the executable, and link it to the Geant4 libraries
 #
-add_executable(programa 
-	main.cpp 
-    /home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/source/Detector/Detector.cpp
-	/home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/source/MyActionInitialization/MyActionInitialization.cpp
-	/home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/source/MyPrimaryGenerator/MyPrimaryGenerator.cpp
+add_executable(programa
+	main.cpp
+	source/Detector/Detector.cpp
+	source/MyActionInitialization/MyActionInitialization.cpp
+	source/MyPrimaryGenerator/MyPrimaryGenerator.cpp
+	source/TrajectoryRecorder/TrajectoryRecorder.cpp
+	source/MySteppingAction/MySteppingAction.cpp
+	source/MyRunAction/MyRunAction.cpp
 #	${sources} 
 #	${headers}
 	)

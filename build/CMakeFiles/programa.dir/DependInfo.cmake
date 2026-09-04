@@ -12,6 +12,9 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/source/Detector/Detector.cpp" "CMakeFiles/programa.dir/source/Detector/Detector.cpp.o" "gcc" "CMakeFiles/programa.dir/source/Detector/Detector.cpp.o.d"
   "/home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/source/MyActionInitialization/MyActionInitialization.cpp" "CMakeFiles/programa.dir/source/MyActionInitialization/MyActionInitialization.cpp.o" "gcc" "CMakeFiles/programa.dir/source/MyActionInitialization/MyActionInitialization.cpp.o.d"
   "/home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/source/MyPrimaryGenerator/MyPrimaryGenerator.cpp" "CMakeFiles/programa.dir/source/MyPrimaryGenerator/MyPrimaryGenerator.cpp.o" "gcc" "CMakeFiles/programa.dir/source/MyPrimaryGenerator/MyPrimaryGenerator.cpp.o.d"
+  "/home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/source/MyRunAction/MyRunAction.cpp" "CMakeFiles/programa.dir/source/MyRunAction/MyRunAction.cpp.o" "gcc" "CMakeFiles/programa.dir/source/MyRunAction/MyRunAction.cpp.o.d"
+  "/home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/source/MySteppingAction/MySteppingAction.cpp" "CMakeFiles/programa.dir/source/MySteppingAction/MySteppingAction.cpp.o" "gcc" "CMakeFiles/programa.dir/source/MySteppingAction/MySteppingAction.cpp.o.d"
+  "/home/lorenzo/Scientific/geant4/ProjetoIntegrador/FolhaDeOuro/source/TrajectoryRecorder/TrajectoryRecorder.cpp" "CMakeFiles/programa.dir/source/TrajectoryRecorder/TrajectoryRecorder.cpp.o" "gcc" "CMakeFiles/programa.dir/source/TrajectoryRecorder/TrajectoryRecorder.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

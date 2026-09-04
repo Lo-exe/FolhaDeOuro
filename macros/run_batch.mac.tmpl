@@ -1,0 +1,20 @@
+# Macro de execucao em lote (batch), preenchida pelo backend web via
+# string.Template (geant4_runner.py). NAO renomear os placeholders abaixo
+# sem atualizar o backend correspondente. NAO editar este arquivo com
+# valores reais -- para testar manualmente, use macros/run_batch_exemplo.mac
+# ou crie uma COPIA deste arquivo.
+#
+# Placeholders: $$particle, $$energy_MeV, $$pos_x_cm, $$pos_y_cm, $$pos_z_cm,
+# $$dir_x, $$dir_y, $$dir_z, $$n_events
+
+/run/verbose 0
+/event/verbose 0
+/tracking/verbose 0
+
+/gps/particle $particle
+/gps/energy $energy_MeV MeV
+/gps/pos/type Point
+/gps/pos/centre $pos_x_cm $pos_y_cm $pos_z_cm cm
+/gps/direction $dir_x $dir_y $dir_z
+
+/run/beamOn $n_events

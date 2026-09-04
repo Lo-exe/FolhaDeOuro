@@ -7,8 +7,7 @@
 #include "G4VPhysicalVolume.hh"
 #include "G4PVPlacement.hh"
 #include "G4SubtractionSolid.hh"
-#include "/home/lorenzo/Scientific/geant4/install/include/Geant4/CLHEP/Units/SystemOfUnits.h"
-using namespace CLHEP;
+#include "G4SystemOfUnits.hh"
 
 G4VPhysicalVolume* Detector::Construct(){
     auto rotacao = new G4RotationMatrix();

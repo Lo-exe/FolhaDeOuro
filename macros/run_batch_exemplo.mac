@@ -1,0 +1,16 @@
+# Exemplo de macro batch ja preenchido (valores identicos ao default do
+# G4ParticleGun original: alpha, 5 MeV, posicao (10cm,0,0), direcao -x).
+# Use este arquivo para testar o modo batch sem precisar mexer em placeholders.
+
+/run/verbose 1
+/event/verbose 0
+/tracking/verbose 0
+
+/gps/particle alpha
+/gps/energy 5 MeV
+/gps/pos/type Point
+/gps/pos/centre 10 0 0 cm
+/gps/direction -1 0 0
+
+
+/run/beamOn 100
