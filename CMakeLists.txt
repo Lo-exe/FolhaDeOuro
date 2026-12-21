@@ -53,6 +53,16 @@ add_executable(programa
 target_link_libraries(programa ${Geant4_LIBRARIES})
 
 #----------------------------------------------------------------------------
+# Quando WITH_GEANT4_UIVIS=OFF (build headless, ex.: imagem Docker do
+# servidor), o Geant4 e compilado sem Qt/OpenGL/X11. O main.cpp usa essa
+# macro pra nao referenciar G4VisExecutive/G4UIExecutive nesse caso --
+# senao o link falharia procurando simbolos de bibliotecas que nao existem
+# nesse build do Geant4.
+if(WITH_GEANT4_UIVIS)
+	target_compile_definitions(programa PRIVATE G4VIS_ENABLED)
+endif()
+
+#----------------------------------------------------------------------------
 # Add program to the project targets
 # (this avoids the need of typing the program name after make)
 #

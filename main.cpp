@@ -13,14 +13,20 @@
 #include "source/Detector/Detector.hh"
 
 //Interface UI
-#include "G4UIExecutive.hh"
 #include "G4UImanager.hh"
 #include "G4String.hh"
 
-//Motor de Visualização
+//Motor de Visualizacao -- so existe/compila quando o Geant4 foi buildado
+// com suporte a UI/Vis (WITH_GEANT4_UIVIS=ON no CMake, o padrao pro uso
+// local). Numa imagem Docker headless (WITH_GEANT4_UIVIS=OFF), essas
+// bibliotecas nem existem no build do Geant4, entao nem incluimos os
+// headers -- ver CMakeLists.txt.
+#ifdef G4VIS_ENABLED
+#include "G4UIExecutive.hh"
 #define G4VIS_USE_OPENGQT
 #include "G4VisExecutive.hh"
 #include "G4VisManager.hh"
+#endif
 
 int main(int argc,char** argv){
     // Semente do gerador de numeros aleatorios: sem isso, o Geant4 usa
@@ -48,6 +54,7 @@ int main(int argc,char** argv){
 
     auto uiManager = G4UImanager::GetUIpointer();
 
+#ifdef G4VIS_ENABLED
     if(argc == 1){
         // Modo interativo (uso local, com display): abre a UI Qt normalmente.
         auto visManager = new G4VisExecutive();
@@ -58,7 +65,18 @@ int main(int argc,char** argv){
 
         delete uiExecutive;
         delete visManager;
-    } else {
+    } else
+#else
+    if(argc == 1){
+        // Build headless (sem UI/Vis) chamado sem macro -- nao tem como
+        // abrir modo interativo, so avisa e sai.
+        std::cerr << "Uso: " << argv[0] << " <macro.mac>  "
+                  << "(build headless, sem suporte a UI interativa)" << std::endl;
+        delete runManager;
+        return 1;
+    } else
+#endif
+    {
         // Modo batch (servidor headless, ex.: backend web): so executa a
         // macro passada em argv[1] e retorna. NAO abre G4UIExecutive/Qt --
         // num servidor sem display isso travava o processo para sempre.
